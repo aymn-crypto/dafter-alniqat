@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.aymn_crypto.twa",
+        "sha256_cert_fingerprints": ["1E:E1:59:C8:60:C2:AA:39:AB:95:1A:CF:16:1D:95:5E:6E:6E:61:81:D7:03:FA:81:0A:FF:F0:BD:1F:96:DB:9F"]
+      }
+    }]
